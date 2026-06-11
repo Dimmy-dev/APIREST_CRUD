@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciamento de Livros</title>
+</head>
+<body>
+    <h1>Biblioteca - Gerenciamento de Livros</h1>
+    
+    <h2>Cadastrar / Editar Livro</h2>
+    <form id="livro-form">
+        <input type="hidden" id="livro-id">
+        
+        <p>
+            <label for="titulo">Título:</label><br>
+            <input type="text" id="titulo" required>
+        </p>
+        
+        <p>
+            <label for="autor">Autor:</label><br>
+            <input type="text" id="autor" required>
+        </p>
+        
+        <p>
+            <label for="genero">Gênero:</label><br>
+            <input type="text" id="genero" required>
+        </p>
+        
+        <p>
+            <label for="ano_publicacao">Ano de Publicação:</label><br>
+            <input type="number" id="ano_publicacao" required>
+        </p>
+        
+        <p>
+            <button type="submit" id="btn-salvar">Salvar Livro</button>
+            <button type="button" id="btn-cancelar" style="display:none;">Cancelar Edição</button>
+        </p>
+    </form>
+
+    <hr>
+
+    <h2>Lista de Livros</h2>
+    <table border="1" width="100%" id="livros-tabela">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Título</th>
+                <th>Autor</th>
+                <th>Gênero</th>
+                <th>Ano</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody id="livros-lista">
+            <!-- Os livros serão carregados aqui via JavaScript -->
+        </tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body>
+</html>
